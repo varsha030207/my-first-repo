@@ -1,0 +1,18 @@
+My Third Commit on GitHub
+
+Hello! My name is Varsha.
+I am learning Python and GitHub step by step.
+
+In my first commit, I pushed my Python code.
+That code prints even numbers.
+
+In my second commit, I learned how to update my code.
+
+Now, in my third commit, I added this text document.
+I am learning how to add, commit and push files to GitHub.
+
+I am very happy because I am improving every day.
+I will add more projects soon.
+
+Thank you for visiting my repository!
+- Varsha
